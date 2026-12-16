@@ -31,12 +31,12 @@ public class WelcomeController {
     }
 
     @GetMapping("/names")
-    public String getNames() {
+    public List<String> getNames() {
         List<String> names = new ArrayList<>();
         names.add("Suad");
         names.add("Ali");
         names.add("Rawaaf");
-        return names.toString();
+        return names;
     }
 
     // this endpoint to display list of course
@@ -80,4 +80,5 @@ public class WelcomeController {
     public String getCoursePrice() {
         return "List of courses Info" + "\n1- Java 1: 300 RS" + "\n2- Java 2: 500 RS" + "\n3- Springboot: 700 RS";
     }
+
 }
