@@ -10,6 +10,11 @@ import java.util.List;
 public class WelcomeController {
     // http://localhost:7000/name
 
+    @GetMapping()
+    public String wellcome() {
+        return "live";
+    }
+
     @GetMapping("/name")
     public String getName() {
         return "My Name Abdulwahab Alsubit";
@@ -29,6 +34,7 @@ public class WelcomeController {
     public String getHelth() {
         return "Server health is up adn runnig";
     }
+
 
     @GetMapping("/names")
     public List<String> getNames() {
